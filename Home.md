@@ -1,6 +1,10 @@
 # Wiki == Troubleshooting
 Welcome to the plant_tech_ams wiki! Right now it's just this page that we use for troubleshooting.
 
+## Struggling to connect to Wifi
+
+The Arduino's Wifi antenna is very small and not very strong, so you might need to move it closer to the Wifi.
+
 ## Mac users unable to get your Hello World up and running
 
 Solution submitted by Alex Siega
