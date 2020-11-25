@@ -5,6 +5,8 @@ Welcome to the plant_tech_ams wiki! Right now it's just this page that we use fo
 
 The Arduino's Wifi antenna is very small and not very strong, so you might need to move it closer to the Wifi.
 
+You can use [this program](https://github.com/OfferZen-Make/plant_tech_ams/blob/master/examples/WiFi/list_wifi.ino) to find SSID's and check signal strength.
+
 ## Mac users unable to get your Hello World up and running
 
 Solution submitted by Alex Siega
