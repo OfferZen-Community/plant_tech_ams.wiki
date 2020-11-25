@@ -17,3 +17,11 @@ Paolo Brizzolari > @Alex Siega it’s cool that you got it working. Just a coupl
 Using the generic 8266 doesn’t guarantee that all the pins will have the right numbers so I’d advise choosing the NodeMCU board once you’ve added the json url to the boards manager
 The alias D4 that disappeared was because of the above. For each board there is an import happening in the background
 If you check the esp8266 libraries you can go into variants/nodemcu/pins_arduino.h [and see the following](https://github.com/OfferZen-Make/plant_tech_ams/blob/master/snippets/pins_arduino.h).
+
+## Windows users USB Driver issues
+
+**Problem**
+Can’t seem to find any that work for me. The ones recommended on the guide don’t help and the “port” option stays grayed out in the arduino ide.
+
+**Solution - Adam Hillier**
+I had the same issue. I installed the driver from here: https://sparks.gogo.co.nz/ch340.html. It worked for me.
