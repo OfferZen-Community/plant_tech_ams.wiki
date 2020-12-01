@@ -31,3 +31,7 @@ Can’t seem to find any that work for me. The ones recommended on the guide don
 
 **Solution - Adam Hillier**
 I had the same issue. I installed the driver from here: https://sparks.gogo.co.nz/ch340.html. It worked for me.
+
+## My pump isn't working
+
+Try connect it to a 3V+ battery to test it.
