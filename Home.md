@@ -24,6 +24,31 @@ Using the generic 8266 doesn’t guarantee that all the pins will have the right
 The alias D4 that disappeared was because of the above. For each board there is an import happening in the background
 If you check the esp8266 libraries you can go into variants/nodemcu/pins_arduino.h [and see the following](https://github.com/OfferZen-Make/plant_tech_ams/blob/master/snippets/pins_arduino.h).
 
+## Mac Big Sur Users
+
+If when trying to upload a sketch to your board you get the following error, then try the steps below.
+
+**pyserial or esptool directories not found next to this upload.py tool.
+
+1. Open ~/Library/Arduino15/packages/esp8266/hardware/esp8266/2.7.4/tools/pyserial/serial/tools/list_ports_osx.py
+2. Comment out lines 29 and 30 and append these lines:
+```
+iokit = ctypes.cdll.LoadLibrary('/System/Library/Frameworks/IOKit.framework/IOKit')
+cf = ctypes.cdll.LoadLibrary('/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation')
+```
+
+If the error is still occurring.
+1. Edit ~/Library/Arduino15/packages/esp8266/hardware/esp8266/2.7.4/tools/esptool/esptool.py
+2. Find the block of code below and comment it out by adding # to the start of each line:
+```
+#try:
+#    import serial.tools.list_ports as list_ports
+#except ImportError:
+#    print("The installed version (%s) of pyserial appears to be too old for esptool.py (Python interpreter %s). "
+#          "Check the README for installation instructions." % (sys.VERSION, sys.executable))
+#    raise
+```
+
 ## Windows users USB Driver issues
 
 **Problem**
