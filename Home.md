@@ -1,7 +1,7 @@
 # Wiki == Troubleshooting
 Welcome to the plant_tech_ams wiki! Right now it's just this page that we use for troubleshooting.
 
-## General
+## Prep troubleshooting
 - If your USB port does not show up in Tools > Port, you may need [the driver](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) for the usb-uart.
   - When that doesn't solve the problem, (this seems to happen when using a MacBook with an USB-C adapter) check this [forum](https://apple.stackexchange.com/questions/334311/connection-of-esp32-esp8266-not-recognized-using-macbook-pro).
   - If you're still stuck, let us know in the Slack Channel so we can help you get it to work!
