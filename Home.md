@@ -1,4 +1,4 @@
-# Wiki == Troubleshooting
+# Troubleshooting
 Welcome to the plant_tech_ams wiki! Right now it's just this page that we use for troubleshooting.
 
 ## Prep troubleshooting
