@@ -34,7 +34,7 @@ Using the generic 8266 doesn’t guarantee that all the pins will have the right
 The alias D4 that disappeared was because of the above. For each board there is an import happening in the background
 If you check the esp8266 libraries you can go into variants/nodemcu/pins_arduino.h [and see the following](https://github.com/OfferZen-Make/plant_tech_ams/blob/master/snippets/pins_arduino.h).
 
-## Mac Big Sur Users
+## Mac OSX: Big Sur upload errors
 
 If when trying to upload a sketch to your board you get the following error, then try the steps below.
 
@@ -59,7 +59,7 @@ If the error is still occurring.
 #    raise
 ```
 
-## Windows users USB Driver issues
+## Windows: USB Driver issues
 
 **Problem**
 Can’t seem to find any that work for me. The ones recommended on the guide don’t help and the “port” option stays grayed out in the arduino ide.
